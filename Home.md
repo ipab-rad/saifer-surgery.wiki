@@ -4,6 +4,14 @@ Welcome to the SAIfer Surgery wiki. This wiki will hold information about the fu
 
 ***
 
+## Research objectives
+
+![Research objectives](https://github.com/ipab-rad/saifer-surgery/blob/master/docs/images/research.png)
+
+Broadly speaking, this project aims to robustly close the loop between specification inference and synthesis. In line with this, we will attempt to learn models and specifications at scale from cross-modal human activity data, building codes of practice and suitable representations thereof, and attempt to synthesis control policies that are safety guaranteed and robust to variations and uncertainty.
+
+At the same time, we seek to address a number of challenges in the surgical domain, including automated suction, tool handover and active lighting/ viewpoint selection, in addition to joint tissue manipulation. Each of these applications will contribute towards the development of a customisable surgical `IDE` that aims to reduce the cognitive burden on surgeons and scrub nurses working in operating theatres.
+
 ## System architecture
 
 The figure below shows the functional block diagram for the software tools. Each of the functional units is briefly discussed below.
