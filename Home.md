@@ -2,7 +2,7 @@
 
 Welcome to the SAIfer Surgery wiki. This wiki will hold information about the functionality developed as part of the SAIfer Surgery Turing project, with an emphasis on the software tools built in support of this project.
 
-## System Architecture
+## System architecture
 
 The figure below shows the functional block diagram for the software tools. Each of the functional units is briefly discussed below.
 
@@ -32,5 +32,30 @@ A number of applications are envisaged as part of the SAIfer surgery project. Th
 * Suction with safety constraints
 * Tool handover
 * Automatic system calibration
+
+### Milestones
+
+Each of the applications above will be developed as part of a number of milestones, including related research objectives.
+
+1. Point-to-point motion control with semantic scene whitelisting
+* Integration with MoveIt!
+* Development of calibration toolbox
+* Semantic scene parsing and planning scene population
+* Point-to-point motion control using MoveIt!
+
+2. Constrained robot learning
+* Collision free non-expert demonstration logging
+* End-to-end learning of reaching tasks
+* End-to-end learning of reaching tasks incorporating joint angle and collision constraints
+* Constrained end-to-end learning of more complex tasks
+
+3. Waypoint control for manifold following
+* Waypoint following with MoveIt!
+* RL waypoint augmentation to deal with perceptual uncertainty
+* Swabbing demo
+
+4. Active viewpoint selection
+* Space carving for 3D reconstruction
+* Active policy learning with temporal logic constraints
 
 
