@@ -2,6 +2,8 @@
 
 Welcome to the SAIfer Surgery wiki. This wiki will hold information about the functionality developed as part of the SAIfer Surgery Turing project, with an emphasis on the software tools built in support of this project.
 
+***
+
 ## System architecture
 
 The figure below shows the functional block diagram for the software tools. Each of the functional units is briefly discussed below.
@@ -33,7 +35,9 @@ A number of applications are envisaged as part of the SAIfer surgery project. Th
 * Tool handover
 * Automatic system calibration
 
-### Milestones
+***
+
+## Milestones
 
 Each of the applications above will be developed as part of a number of milestones, including related research objectives.
 
