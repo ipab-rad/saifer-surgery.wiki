@@ -6,20 +6,22 @@ ROS init
 
 >  roscore
 
-## Individual arms
+## Single arms
 
 Arms, pendants and control boxes have color stickers on them to identify the two arms:
 
 * Blue arm (closer to window) - local IP 192.168.101.1
 * Red arm (closer to door) - local IP 192.168.101.3
 
-1. Use pendant (display) to activate the physical arm 
+Using the following procedure you can control
+
+#### 1. Use pendant (display) to activate the physical arm 
 - power on robot control system using "O" hw button
 - click to initialize robot
 - click to power on arm
 - click to Start
 
-2. Run UR driver with robot_ip of the robot you want to use (.1 or .3)
+#### 2. Run UR driver with robot_ip of the robot you want to use (.1 or .3)
 > roslaunch ur_modern_driver ur10_bringup.launch robot_ip:=192.168.101.3 [reverse_port:=192.168.100.4]
 
 You should see something like
@@ -29,7 +31,7 @@ You should see something like
 [ INFO] [1561635778.400637506]: Trajectory thread started
 ```
 
-3. Run MoveIt planner
+#### 3. Run MoveIt planner
 > roslaunch ur10_moveit_config ur10_moveit_planning_execution.launch
 
 You should see something like
@@ -39,3 +41,38 @@ You should see something like
 You can start planning now!
 ```
 
+#### 4. Run RViz for scene display and interactive planning interface
+> rviz -d /opt/ros/kinetic/share/ur10_moveit_config/launch/moveit.rviz
+
+
+You should see something like
+
+![RViz with UR](https://bitbucket-assetroot.s3.amazonaws.com/repository/pB4bBb/14031832-ariac_2019_moveit_labeled.png?Signature=5sEwkNMEHGc1XFhxHsUyErIOArs%3D&Expires=1561637996&AWSAccessKeyId=AKIAIQWXW6WLXMB5QZAQ)
+
+#### Interactive planing 
+
+  1. Drag blue ball to target pose
+  2. Switch to MotionPlanning plugin / Planning tab / Commands
+  3. Click Plan button and see the result animation
+  4. IF MOTION IS TOO LARGE THEN STOP / REPLAN!
+  5. KEEP YOUR HAND ON RED E-STOP BUTTON OF THE ACTIVE ARM!
+  6. Click Execute button
+
+[Moveit tutorial](http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html)
+
+## Grippers
+
+### 2-finger
+
+Connected via USB directly to the control PC
+...
+
+### 3-finger
+
+Connected via Ethernet directly to the control PC
+....
+
+## Dual arm configuration
+
+Coming soon
+...
