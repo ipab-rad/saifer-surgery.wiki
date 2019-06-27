@@ -2,9 +2,10 @@
 
 Run the following commands in individual terminals, eg. using terminator split screen
 
-ROS init
+ROS system init
+`roscore`
 
->  roscore
+_Always two persons must be present to run the real robot, and one always within reach of E-STOP red button._
 
 ## Single arms
 
@@ -22,7 +23,7 @@ Using the following procedure you can control
 - click to Start
 
 #### 2. Run UR driver with robot_ip of the robot you want to use (.1 or .3)
-> roslaunch ur_modern_driver ur10_bringup.launch robot_ip:=192.168.101.3 [reverse_port:=192.168.100.4]
+`roslaunch ur_modern_driver ur10_bringup.launch robot_ip:=192.168.101.3 [reverse_port:=192.168.100.4]`
 
 You should see something like
 ```
@@ -32,7 +33,7 @@ You should see something like
 ```
 
 #### 3. Run MoveIt planner
-> roslaunch ur10_moveit_config ur10_moveit_planning_execution.launch
+`roslaunch ur10_moveit_config ur10_moveit_planning_execution.launch`
 
 You should see something like
 ```
@@ -42,7 +43,7 @@ You can start planning now!
 ```
 
 #### 4. Run RViz for scene display and interactive planning interface
-> rviz -d /opt/ros/kinetic/share/ur10_moveit_config/launch/moveit.rviz
+`rviz -d /opt/ros/kinetic/share/ur10_moveit_config/launch/moveit.rviz`
 
 
 You should see something like
@@ -54,7 +55,7 @@ You should see something like
   1. Drag blue ball to target pose
   2. Switch to MotionPlanning plugin / Planning tab / Commands
   3. Click Plan button and see the result animation
-  4. IF MOTION IS TOO LARGE THEN STOP / REPLAN!
+  4. IF PLANNED MOTION IS TOO LARGE OR HAS COLLISION RISK THEN STOP / REPLAN!
   5. KEEP YOUR HAND ON RED E-STOP BUTTON OF THE ACTIVE ARM!
   6. Click Execute button
 
