@@ -1,8 +1,9 @@
 # Instructions to run the system
 
-Run the following commands in individual terminals, eg. using terminator split screen
+Run the following commands in individual terminals, eg. using terminator split screen.
 
-ROS system init
+#### 0. ROS system init
+
 `roscore`
 
 _Always two persons must be present to run the real robot, and one always within reach of E-STOP red button._
