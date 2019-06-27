@@ -11,7 +11,7 @@ _Always two persons must be present to run the real robot, and one always within
 
 Arms, pendants and control boxes have color stickers on them to identify the two arms:
 
-* Blue arm (closer to window) - local IP 192.168.101.1
+* Blue arm (closer to window) - local IP 192.168.100.1
 * Red arm (closer to door) - local IP 192.168.101.3
 
 Using the following procedure you can control
@@ -22,8 +22,8 @@ Using the following procedure you can control
 - click to power on arm
 - click to Start
 
-#### 2. Run UR driver with robot_ip of the robot you want to use (.1 or .3)
-`roslaunch ur_modern_driver ur10_bringup.launch robot_ip:=192.168.101.3 [reverse_port:=192.168.100.4]`
+#### 2. Run UR driver with robot_ip of the robot you want to use (.100.1 or .101.3)
+`roslaunch ur_modern_driver ur10_bringup.launch robot_ip:=192.168.100.1 [reverse_port:=192.168.100.4]`
 
 You should see something like
 ```
