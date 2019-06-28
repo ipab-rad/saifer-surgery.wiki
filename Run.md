@@ -64,18 +64,17 @@ You should see something like
 
 ## Grippers
 
-### 2-finger
+### 2-finger 85
 
-Connected via USB directly to the control PC
-...
+Must be connected via USB directly to the control PC
+`roslaunch robotiq_85_bringup robotiq_85.launch run_test:=false comport:=/dev/ttyUSB1`
+
+You might need to change the USB port number. Set run_test:=true for Rviz demo.
 
 ### 3-finger
 
 Connected via Ethernet directly to the control PC
 
-`roslaunch robotiq_85_bringup robotiq_85.launch run_test:=false comport:=/dev/ttyUSB1`
-
-You might need to change the USB port number. Set run_test:=true for Rviz demo.
 
 ## Dual arm configuration
 
