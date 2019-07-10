@@ -15,8 +15,9 @@ Routing tables are as follows:
 
 `192.168.101.0   *               255.255.255.0   U     100    0        0 enp7s0`
 
-On ethernet device enp6s0, the PC is connected using IP `192.168.100.2`
-On ethernet device enp7s0, the PC is connected using IP `192.168.101.4`
+On ethernet device enp6s0, the PC is connected using IP `192.168.100.2`.
+
+On ethernet device enp7s0, the PC is connected using IP `192.168.101.4`.
 
 ## Gripper interfaces
 
