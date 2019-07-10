@@ -1,0 +1,27 @@
+# Current configuration:
+
+The current system consists of two UR10 manipulators (named red and blue, to match the red and blue marks on each arm and operator console). Blue is equipped with a two fingered robotiq 85 gripper and a robotiq force torque sensor, while red is equipped with a 3 fingered robotiq gripper.
+
+## Networking
+
+Blue: `192.168.100.1`
+Red: `192.168.101.3`
+
+Both manipulators are connected to an operator PC, with multiple network cards.
+
+Routing tables are as follows:
+`192.168.100.0   *               255.255.255.0   U     100    0        0 enp6s0`
+`192.168.101.0   *               255.255.255.0   U     100    0        0 enp7s0`
+
+On ethernet device enp6s0, the PC is connected using IP `192.168.100.2`
+On ethernet device enp7s0, the PC is connected using IP `192.168.101.4`
+
+## Gripper interfaces
+
+The two fingered gripper is connected to the operator PC using a USB interface, at `/dev/ttyUSB1`
+
+The three fingered gripper is connected via ethernet, on network (TBC)
+
+## Force torque sensors
+
+(TBC)
