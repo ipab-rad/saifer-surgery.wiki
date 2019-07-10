@@ -1,6 +1,6 @@
 # Instructions to run the system
 
-Run the following commands in individual terminals, eg. using terminator split screen.
+# Launch 
 
 #### 0. ROS system init
 
@@ -23,33 +23,10 @@ Using the following procedure you can control
 - click to power on arm
 - click to Start
 
-#### 2. Run UR driver with robot_ip of the robot you want to use (.100.1 or .101.3)
-`roslaunch ur_modern_driver ur10_bringup.launch robot_ip:=192.168.100.1 [reverse_port:=192.168.100.4]`
+#### 2. Run the blue launch file for blue robot
+`roslaunch saif_launch blue.launch`
 
-You should see something like
-```
-[ INFO] [1561635778.398530069]: Connection established for 192.168.101.3:30002
-[ INFO] [1561635778.400511340]: Starting ActionServer
-[ INFO] [1561635778.400637506]: Trajectory thread started
-```
-
-#### 3. Run MoveIt planner
-`roslaunch ur10_moveit_config ur10_moveit_planning_execution.launch`
-
-You should see something like
-```
-[ INFO] [1561636003.970096069]: MoveGroup context using planning plugin ompl_interface/OMPLPlanner
-[ INFO] [1561636003.970106938]: MoveGroup context initialization complete
-You can start planning now!
-```
-
-#### 4. Run RViz for scene display and interactive planning interface
-`rviz -d /opt/ros/kinetic/share/ur10_moveit_config/launch/moveit.rviz`
-
-
-You should see something like
-
-![RViz with UR](https://bitbucket-assetroot.s3.amazonaws.com/repository/pB4bBb/14031832-ariac_2019_moveit_labeled.png?Signature=5sEwkNMEHGc1XFhxHsUyErIOArs%3D&Expires=1561637996&AWSAccessKeyId=AKIAIQWXW6WLXMB5QZAQ)
+This launches the two finger gripper, force torque sensor and ur10 driver, along with MoveIt trajectory following code and an rviz motion planning interface.
 
 #### Interactive planing 
 
@@ -58,18 +35,12 @@ You should see something like
   3. Click Plan button and see the result animation
   4. IF PLANNED MOTION IS TOO LARGE OR HAS COLLISION RISK THEN STOP / REPLAN!
   5. KEEP YOUR HAND ON RED E-STOP BUTTON OF THE ACTIVE ARM!
+  6. MAKE SURE NO WRIST ROTATION IS IN PLAN!
   6. Click Execute button
 
 [Moveit tutorial](http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html)
 
 ## Grippers
-
-### 2-finger 85
-
-Must be connected via USB directly to the control PC
-`roslaunch robotiq_85_bringup robotiq_85.launch run_test:=false comport:=/dev/ttyUSB1`
-
-You might need to change the USB port number. Set run_test:=true for Rviz demo.
 
 ### 3-finger
 
