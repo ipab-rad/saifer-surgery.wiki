@@ -9,7 +9,7 @@ Red: `192.168.101.3`
 
 Both manipulators are connected to an operator PC, with multiple network cards.
 
-Routing tables are as follows:
+Routing table entries are as follows:
 
 `192.168.100.0   *               255.255.255.0   U     100    0        0 enp6s0`
 
