@@ -10,7 +10,9 @@ Red: `192.168.101.3`
 Both manipulators are connected to an operator PC, with multiple network cards.
 
 Routing tables are as follows:
+
 `192.168.100.0   *               255.255.255.0   U     100    0        0 enp6s0`
+
 `192.168.101.0   *               255.255.255.0   U     100    0        0 enp7s0`
 
 On ethernet device enp6s0, the PC is connected using IP `192.168.100.2`
