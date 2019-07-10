@@ -1,7 +1,5 @@
 # Instructions to run the system
 
-# Launch 
-
 _Two persons must be always be present to run the real robot, and one always within reach of E-STOP red button._
 
 ## Single arms
