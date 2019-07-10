@@ -20,6 +20,12 @@ Using the following procedure you can control
 #### 2. Run the launch file for blue robot
 `roslaunch saifer_launch blue.launch`
 
+or 
+
+`roslaunch saifer_launch red.launch` for the red robot.
+
+NB: Only run one robot at a time.
+
 You should see: 
 
 _You can start planning now_
