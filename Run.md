@@ -24,7 +24,7 @@ Using the following procedure you can control
 - click to Start
 
 #### 2. Run the launch file for blue robot
-`roslaunch saif_launch blue.launch`
+`roslaunch saifer_launch blue.launch`
 
 You should see: 
 
