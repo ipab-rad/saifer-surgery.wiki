@@ -1,3 +1,3 @@
 Ubuntu 16.04, ROS Kinetic + MoveIt!
 
-`sudo apt-get install ros-kinetic-soem`
+`sudo apt-get install ros-kinetic-soem ros-kinetic-socketcan-interface`
