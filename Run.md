@@ -6,7 +6,7 @@
 
 `roscore`
 
-_Always two persons must be present to run the real robot, and one always within reach of E-STOP red button._
+_Two persons must be always be present to run the real robot, and one always within reach of E-STOP red button._
 
 ## Single arms
 
@@ -23,10 +23,14 @@ Using the following procedure you can control
 - click to power on arm
 - click to Start
 
-#### 2. Run the blue launch file for blue robot
+#### 2. Run the launch file for blue robot
 `roslaunch saif_launch blue.launch`
 
-This launches the two finger gripper, force torque sensor and ur10 driver, along with MoveIt trajectory following code and an rviz motion planning interface.
+You should see: 
+
+_You can start planning now_
+
+This script launches the two finger gripper, force torque sensor and ur10 driver, along with MoveIt trajectory following code and an rviz motion planning interface.
 
 #### Interactive planing 
 
