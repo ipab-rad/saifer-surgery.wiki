@@ -2,10 +2,6 @@
 
 # Launch 
 
-#### 0. ROS system init
-
-`roscore`
-
 _Two persons must be always be present to run the real robot, and one always within reach of E-STOP red button._
 
 ## Single arms
