@@ -15,6 +15,8 @@ Routing table entries are as follows:
 
 `192.168.101.0   *               255.255.255.0   U     100    0        0 enp7s0`
 
+`192.168.1.0     *               255.255.255.0   U     100    0        0 enp8s0`
+
 On ethernet device enp6s0, the PC is connected using IP `192.168.100.2`.
 
 On ethernet device enp7s0, the PC is connected using IP `192.168.101.4`.
@@ -23,7 +25,7 @@ On ethernet device enp7s0, the PC is connected using IP `192.168.101.4`.
 
 The two fingered gripper is connected to the operator PC using a USB interface, at `/dev/ttyUSB1`
 
-The three fingered gripper is connected via ethernet, on network (TBC)
+The three fingered gripper `192.168.1.11`, is connected via ethernet device enp8s0, using IP `192.168.1.2`.
 
 ## Force torque sensors
 
