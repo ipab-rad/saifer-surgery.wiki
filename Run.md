@@ -70,9 +70,3 @@ This script launches the two finger gripper, force torque sensor and ur10 driver
   6. Click Execute button
 
 [Moveit tutorial](http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html)
-
-## Grippers
-
-### 3-finger
-
-Connected via Ethernet directly to the control PC
