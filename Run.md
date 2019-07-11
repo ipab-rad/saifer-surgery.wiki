@@ -17,7 +17,7 @@ You should see:
 
 _You can start planning now_
 
-This script launches gripper drivers, force torque sensor and ur10 drivers, along with MoveIt trajectory following code and an rviz motion planning interface for both arms.
+and a set of grey collision objects for the table, ceiling and kinects appear in rviz. This script launches gripper drivers, force torque sensor and ur10 drivers, along with MoveIt trajectory following code and an rviz motion planning interface for both arms.
 
 #### Interactive planing 
 
