@@ -2,7 +2,34 @@
 
 _Two persons must be always be present to run the real robot, and one always within reach of E-STOP red button._
 
-## Single arms
+## Dual arm execution
+
+#### 1. Use pendant (display) to activate the physical arm (both red and blue) 
+- power on robot control system using "O" hw button
+- click to initialize robot
+- click to power on arm
+- click to Start
+
+#### 2. Launch the dual arm system
+`roslaunch saifer_launch dual_arm.launch`
+
+You should see: 
+
+_You can start planning now_
+
+This script launches gripper drivers, force torque sensor and ur10 drivers, along with MoveIt trajectory following code and an rviz motion planning interface for both arms.
+
+#### Interactive planing 
+
+  1. Drag blue ball to target pose
+  2. Switch to MotionPlanning plugin / Planning tab / Commands
+  3. Click Plan button and see the result animation
+  4. IF PLANNED MOTION IS TOO LARGE OR HAS COLLISION RISK THEN STOP / REPLAN!
+  5. KEEP YOUR HAND ON RED E-STOP BUTTON OF THE ACTIVE ARM!
+  6. MAKE SURE NO WRIST ROTATION IS IN PLAN!
+  6. Click Execute button
+
+## Single arm execution
 
 Arms, pendants and control boxes have color stickers on them to identify the two arms:
 
@@ -24,7 +51,7 @@ or
 
 `roslaunch saifer_launch red.launch` for the red robot.
 
-NB: Only run one robot at a time.
+NB: Only run one robot at a time using these launch scripts. Follow the dual arm instructions for both.
 
 You should see: 
 
@@ -49,9 +76,3 @@ This script launches the two finger gripper, force torque sensor and ur10 driver
 ### 3-finger
 
 Connected via Ethernet directly to the control PC
-
-
-## Dual arm configuration
-
-Coming soon
-...
