@@ -70,4 +70,8 @@ Each of the applications above will be developed as part of a number of mileston
 * Space carving for 3D reconstruction
 * Active policy learning with temporal logic constraints
 
+### Implementation Roadmap
+
+A more detailed breakdown of the project work is [on trello](https://trello.com/b/HuEpjRpY/group-board)
+
 
