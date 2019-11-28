@@ -28,4 +28,4 @@ The two fingered gripper is connected to the operator PC using a USB interface, 
 The three fingered gripper, ip address `192.168.1.11`, is connected via ethernet device enp8s0, using operator PC ip address `192.168.1.2`.
 
 ## Force torque sensors
-A single robotiq force torque sensor (FT 300) is connected via `/dev/ttyUSB0`.
+Two robotiq force torque sensors (FT 300) are connected with udev rules mapping to `/ft_red` and `/ft_blue` respectively.
