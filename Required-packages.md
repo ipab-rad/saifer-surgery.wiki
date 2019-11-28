@@ -6,8 +6,8 @@
 
 Libfreenect2
 
-https://github.com/OpenKinect/libfreenect2
+Install using instructions on the OpenKinect [repository](https://github.com/OpenKinect/libfreenect2)
 
 ### Ultrasound frame grabber
 
-https://www.epiphan.com/support/dvi2usb-3-0-software-documentation/?utm_source=Support&utm_medium=Web&utm_campaign=DVI2USB3.0
+Install using debs available at [epiphan](https://www.epiphan.com/support/dvi2usb-3-0-software-documentation/?utm_source=Support&utm_medium=Web&utm_campaign=DVI2USB3.0)
