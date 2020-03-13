@@ -45,33 +45,3 @@ A number of applications are envisaged as part of the SAIfer surgery project. Th
 
 ***
 
-## Milestones
-
-Each of the applications above will be developed as part of a number of milestones, including related research objectives.
-
-1. Point-to-point motion control with semantic scene whitelisting
-* Integration with MoveIt!
-* Development of calibration toolbox
-* Semantic scene parsing and planning scene population
-* Point-to-point motion control using MoveIt!
-
-2. Constrained robot learning
-* Collision free non-expert demonstration logging
-* End-to-end learning of reaching tasks
-* End-to-end learning of reaching tasks incorporating joint angle and collision constraints
-* Constrained end-to-end learning of more complex tasks
-
-3. Waypoint control for manifold following
-* Waypoint following with MoveIt!
-* RL waypoint augmentation to deal with perceptual uncertainty
-* Swabbing demo
-
-4. Active viewpoint selection
-* Space carving for 3D reconstruction
-* Active policy learning with temporal logic constraints
-
-### Implementation Roadmap
-
-A more detailed breakdown of the project work is [on trello](https://trello.com/b/HuEpjRpY/group-board)
-
-
