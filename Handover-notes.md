@@ -1,14 +1,22 @@
 ### Hardware/ Conections interfaces/ Network setup
 
 - UR10's connected on RedArm and BlueArm networks
+- FT sensors are USB
+- 2 Finger gripper is usb
+- 3 Finger is ethernet
 - see [Networks and interfaces](https://github.com/ipab-rad/saifer-surgery/wiki/Hardware-and-interfaces) for details.
 
 ** BlueArm cable is loose needs checking.
 
-
 - USB port /dev/* files are renamed to avoid arbitrary numbering (add link how)
 
-### Kinects
+### Sensors 
+
+- Realsense USB (sometimes needs unplugging and replugging for streaming to work)
+- Start realsense camera using `roslaunch realsense2_camera rs_rgb.launch`
+
+
+
 
 ### Building Repository/ Layout
 
