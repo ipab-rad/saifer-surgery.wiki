@@ -22,6 +22,7 @@
 
 ### Repository notes
 
+- Might get a compile failure in one robot driver (git checkout catkin)
 - Master does velocity control, but no pendant
 - Position-control-with-pendant, allows pendant ** position control needs maintenance around moveit
 
