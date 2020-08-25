@@ -20,7 +20,10 @@
 - Ultrasound (usb webcam [see here](https://github.com/ipab-rad/saifer-surgery/tree/master/src/saif_sensors/src/ultrasound_epiphan))
 - Kinect (might work - still needs testing and lots of work - see [this](https://github.com/ipab-rad/saifer-surgery/tree/master/src/saif_sensors/src/))
 
-### Building Repository/ Layout
+### Repository notes
+
+- Master does velocity control, but no pendant
+- Position-control-with-pendant, allows pendant ** position control needs maintenance around moveit
 
 ### Startup scripts
 
