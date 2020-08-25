@@ -28,6 +28,8 @@
 
 ### Startup scripts
 
+- See [folder here](https://github.com/ipab-rad/saifer-surgery/tree/master/src/saif_apps)
+
 ### Moveit + URDFs
 
 ### Common Workflows 
