@@ -32,6 +32,13 @@
 
 ### Moveit + URDFs
 
+Reconfigure urdfs
+- Edit *.urdf.xacro
+- xacro *.urdf.xacro > *.urdf
+- `roslaunch moveit_setup_assistant setup_assistant.launch`
+- Open folder dual_moveit, red_moveit, blue_moveit
+- Don't overwrite dual_moveit_controller_manager.launch.xml as this points to custom controllers.yaml file for our setup
+
 ### Common Workflows 
 
 - Moveit
