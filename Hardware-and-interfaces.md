@@ -1,6 +1,6 @@
 # Current configuration:
 
-The current system consists of two ceiling mounted UR10 manipulators (named red and blue, to match the red and blue marks on each arm and operator console). Blue is equipped with a two fingered robotiq 85 gripper and a robotiq force torque sensor, while red is equipped with a 3 fingered robotiq gripper.
+The current system consists of two ceiling mounted UR10 manipulators (named red and blue, to match the red and blue marks on each arm and operator console). Blue is equipped with a two fingered robotiq 85 gripper and a robotiq force torque sensor, while red is equipped with a 3 fingered robotiq gripper. Networks to connect to RedArm and BlueArm and 3Finger are already configured.
 
 ## Networking
 
