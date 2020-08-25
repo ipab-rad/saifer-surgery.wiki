@@ -17,9 +17,8 @@
 
 - Realsense USB (sometimes needs unplugging and replugging for streaming to work)
 - Start realsense camera using `roslaunch realsense2_camera rs_rgb.launch`
-
-- Ultrasound (usb webcam [see here](https://github.com/ipab-rad/saifer-surgery/tree/master/src/saif_sensors/src/ultrasound_epiphan)))
-
+- Ultrasound (usb webcam [see here](https://github.com/ipab-rad/saifer-surgery/tree/master/src/saif_sensors/src/ultrasound_epiphan))
+- Kinect (might work - still needs testing and lots of work - see [this](https://github.com/ipab-rad/saifer-surgery/tree/master/src/saif_sensors/src/))
 
 ### Building Repository/ Layout
 
